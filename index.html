@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>Study Planner</h1>
+
+    <div class="controls">
+        <input id="subject" placeholder="Subject">
+        <input id="exam" type="date">
+        <input id="daily" type="number" placeholder="Min / day">
+        <button id="add">Add / Save</button>
+    </div>
+
+    <div class="list">
+        <div class="head">
+            <span>Subject</span>
+            <span>Exam</span>
+            <span>Days</span>
+            <span>Actions</span>
+        </div>
+
+        <div id="items"></div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
